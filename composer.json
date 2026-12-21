@@ -83,7 +83,7 @@
     "allow-plugins": {
       "phpstan/extension-installer": true
     }
-  }
+  },
   "policy": {
     "advisories": {
       "ignore": {
