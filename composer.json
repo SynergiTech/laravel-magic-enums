@@ -84,4 +84,11 @@
       "phpstan/extension-installer": true
     }
   }
+  "policy": {
+    "advisories": {
+      "ignore": {
+        "laravel/framework": "you can install whichever laravel version you want to"
+      }
+    }
+  }
 }
