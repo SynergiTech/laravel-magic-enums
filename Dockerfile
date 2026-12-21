@@ -6,7 +6,7 @@ RUN apk add git zip unzip autoconf make g++ oniguruma-dev
 # apparently newer xdebug needs these now?
 RUN apk add --update linux-headers
 
-RUN pecl install xdebug && docker-php-ext-enable xdebug
+RUN pie install xdebug/xdebug
 
 RUN curl -sS https://getcomposer.org/installer | php \
     && mv composer.phar /usr/local/bin/composer
