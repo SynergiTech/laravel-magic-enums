@@ -88,7 +88,8 @@
     "advisories": {
       "ignore": {
         "laravel/framework": "you can install whichever laravel version you want to",
-        "nesbot/carbon": "you can install whichever carbon version you want to"
+        "nesbot/carbon": "you can install whichever carbon version you want to",
+        "orchestra/testbench": "you can install whichever testbench version you want to"
       }
     }
   }
